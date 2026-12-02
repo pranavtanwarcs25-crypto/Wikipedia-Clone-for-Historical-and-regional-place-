@@ -1,4 +1,3 @@
-/* CSS VARIABLES (FOR LIGHT & DARK MODE) */
 :root {
   --bg-color: #ffffff;
   --text-color: #202122;
@@ -86,7 +85,6 @@ button:hover {
   background-color: var(--btn-hover);
 }
 
-/* TABLE OF CONTENTS */
 .toc {
   background-color: var(--panel-bg);
   border: 1px solid var(--border-color);
@@ -117,7 +115,6 @@ button:hover {
   text-decoration: underline;
 }
 
-/* INFOBOX */
 .infobox {
   float: right;
   width: 290px;
@@ -152,7 +149,6 @@ button:hover {
   border-radius: 2px;
 }
 
-/* SECTIONS & TABLES */
 section {
   margin-bottom: 10px;
 }
